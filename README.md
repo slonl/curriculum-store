@@ -4,7 +4,7 @@
 1. run `./init.sh` from the scripts folder
 2. do an 'npm update' in the root folder ( in `curriculum-store/ here` ).
 3. from the scripts folder run `node tojsontag.mjs`
-4. convert the curriculum.jsontag database from the scripts folder using `node convert.mjs ../data/schema.jsontag ../data/curriculum.jsontag ../data/data.jsontag`
+4. from the `curriculum-store/` root folder run `npm run build` to convert `data/curriculum.jsontag` into the simplystore database `data/data.jsontag`. This runs `node node_modules/@muze-nl/simplystore/scripts/convert.mjs data/curriculum.jsontag data/data.jsontag src/index.mjs data/schema.jsontag`. Remove any existing `data/data.jsontag` first, the converter refuses to overwrite an existing store.
 
 ### Query limits
 
